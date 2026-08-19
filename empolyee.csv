@@ -1,0 +1,9 @@
+employee_id,employee_name,department_id,salary,city
+101,Rahul,1,45000,Rajkot
+102,Priya,2,52000,Ahmedabad
+103,Amit,3,48000,Rajkot
+104,Neha,1,55000,Surat
+105,Karan,4,60000,Mumbai
+106,Riya,5,47000,Vadodara
+107,Jay,NULL,42000,Rajkot
+108,Mehul,6,50000,Jamnagar
